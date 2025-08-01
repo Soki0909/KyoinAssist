@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".StudentListActivity">
+
+    <TextView
+        android:id="@+id/tv_header_student_list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="生徒一覧"
+        android:textSize="20sp"
+        android:padding="16dp"
+        android:background="#DDDDDD"/>
+
+    <ListView
+        android:id="@+id/lv_students"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/tv_header_student_list"
+        android:layout_above="@+id/bt_bulk_attendance"/>
+
+    <Button
+        android:id="@+id/bt_bulk_attendance"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:text="このクラスの出欠を一括管理"
+        android:layout_margin="8dp"/>
+
+</RelativeLayout>

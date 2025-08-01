@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">KyoinAssist</string>
+
+    <string name="title_activity_class_club_list">担当一覧</string>
+    <string name="title_activity_student_list">生徒一覧</string>
+    <string name="title_activity_student_dashboard">生徒ダッシュボード</string>
+    <string name="title_activity_bulk_attendance">一括出欠管理</string>
+</resources>
